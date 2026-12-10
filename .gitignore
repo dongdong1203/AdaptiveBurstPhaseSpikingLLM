@@ -1,0 +1,52 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# --- Environments / secrets ---
+.env
+.env.*
+.venv/
+venv/
+ENV/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# --- Hugging Face / local caches ---
+hf_cache/
+.cache/
+**/dataloader_*.cache
+
+# --- Experiment outputs ---
+log/
+logs/
+**/log/
+*.log
+outputs/
+results/
+wandb/
+mlruns/
+
+# --- Model / neuron artifacts ---
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+retrain_dir/
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+*.ipynb
