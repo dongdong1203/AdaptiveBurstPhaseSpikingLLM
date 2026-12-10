@@ -63,7 +63,7 @@ bash run_block_burst_sweep.sh 0 Llama-3-8B
 ```
 
 Defaults: `PPL_DATASETS=wikitext2,c4,redpajama,pile`,
-`EVAL_TASKS=piqa,arc_easy,arc_challenge,winogrande` (hellaswag excluded),
+`EVAL_TASKS=piqa,arc_easy,arc_challenge,winogrande`,
 `SKIP_EXISTING=1`.
 
 Logs under `run_scripts/log/block_burst_all/`.
@@ -86,9 +86,3 @@ CUDA_VISIBLE_DEVICES=0 python ann_ppl.py --model_tag Llama-3-8B
 | `utils/`, `quantize/`, `SNN/` | Shared loaders / quant / spike ops |
 | `run_scripts/run_block_burst.sh` | One-cell runner |
 | `run_scripts/run_block_burst_sweep.sh` | T×r grid |
-
-## Tests
-
-```bash
-PYTHONPATH=. python -m unittest test_block_burst_search.py
-```
